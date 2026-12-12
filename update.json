@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Migool44/ChaudiereToby-releases/main/ChaudiereToby-v15.apk",
-  "sha256": "d3d48e85ebdcc7198acb0d807283224b7bdf2153e5d2a47cad418b00f6617037",
-  "changelog": "Version 2.4\n- Nouvel onglet Granulés : jauge estimée du réservoir et jours restants\n- Boutons « Réservoir plein » et « J'ai ajouté des sacs », dernier remplissage modifiable\n- Consommation mesurée automatiquement entre deux remplissages à ras\n- Sacs et dépenses : achats, stock au garage, comparaison des marques, dépenses par hiver et par mois\n- Petite jauge de granulés sur l'accueil\n- Température des fumées sur l'accueil (appui = explication)\n- Mode éco affiché, avec le bouton Éteindre\n- Température de l'eau réglable pour chaque plage horaire\n- Horaires : enregistrement plus fiable, même à distance\n- Molette plus grande, échelle 50 à 70 °C (réglable)\n- Réglage de la puissance (1 à 5)\n- Connexion à distance automatique, sans avoir à actualiser"
+  "apkUrl": "https://raw.githubusercontent.com/Migool44/ChaudiereToby-releases/main/ChaudiereToby-v16.apk",
+  "sha256": "d6745a5e23df578ef18bbb58e9c3ee58e8b73d546a950a6275ad448ad7ca40f2",
+  "changelog": "Version 2.5\n- Nouvel onglet Granulés : jauge estimée du réservoir et jours restants\n- Boutons « Réservoir plein » et « J'ai ajouté des sacs », dernier remplissage modifiable\n- Consommation mesurée automatiquement entre deux remplissages à ras\n- Sacs et dépenses : achats, stock au garage, comparaison des marques, dépenses par hiver et par mois\n- Petite jauge de granulés sur l'accueil\n- Température des fumées sur l'accueil (appui = explication)\n- Mode éco affiché, avec le bouton Éteindre\n- Température de l'eau réglable pour chaque plage horaire\n- Horaires : enregistrement plus fiable, même à distance\n- Molette plus grande, échelle 50 à 70 °C (réglable)\n- Réglage de la puissance (1 à 5)\n- Connexion à distance automatique, sans avoir à actualiser."
 }
